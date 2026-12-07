@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.3](https://github.com/RockefellerArchiveCenter/digitized_image_trigger/compare/v1.0.2...v1.0.3) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([9a33af6](https://github.com/RockefellerArchiveCenter/digitized_image_trigger/commit/9a33af6ca9b48bf84320a826a1add5ba5f63b943))
+* **deps:** Scheduled dependency updates ([5a21b23](https://github.com/RockefellerArchiveCenter/digitized_image_trigger/commit/5a21b23d955ac457cd61b5a42b4ed6e3b80f3436))
+
 ## [1.0.2](https://github.com/RockefellerArchiveCenter/digitized_image_trigger/compare/v1.0.1...v1.0.2) (2026-11-02)
 
 
